@@ -1,0 +1,11 @@
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\bin\Debug\ExemploWF37.exe.config
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\bin\Debug\ExemploWF37.exe
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\bin\Debug\ExemploWF37.pdb
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.csproj.AssemblyReference.cache
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.Form1.resources
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.Properties.Resources.resources
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.csproj.GenerateResource.cache
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.csproj.CoreCompileInputs.cache
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.exe
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.pdb
+C:\Users\luis_\source\repos\WindowsForms37\ExemploWF37\obj\Debug\ExemploWF37.exe.config
