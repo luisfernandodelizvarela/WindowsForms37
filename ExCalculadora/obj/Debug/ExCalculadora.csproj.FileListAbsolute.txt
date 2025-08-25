@@ -1,0 +1,11 @@
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\bin\Debug\ExCalculadora.exe.config
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\bin\Debug\ExCalculadora.exe
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\bin\Debug\ExCalculadora.pdb
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.csproj.AssemblyReference.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.Form1.resources
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.Properties.Resources.resources
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.csproj.GenerateResource.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.exe
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.pdb
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\ExCalculadora\obj\Debug\ExCalculadora.exe.config

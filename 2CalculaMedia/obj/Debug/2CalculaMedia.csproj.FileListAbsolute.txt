@@ -1,0 +1,10 @@
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\bin\Debug\2CalculaMedia.exe.config
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\bin\Debug\2CalculaMedia.exe
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\bin\Debug\2CalculaMedia.pdb
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\obj\Debug\2CalculaMedia.csproj.AssemblyReference.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\obj\Debug\_2CalculaMedia.Form1.resources
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\obj\Debug\_2CalculaMedia.Properties.Resources.resources
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\obj\Debug\2CalculaMedia.csproj.GenerateResource.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\obj\Debug\2CalculaMedia.csproj.CoreCompileInputs.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\obj\Debug\2CalculaMedia.exe
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\2CalculaMedia\obj\Debug\2CalculaMedia.pdb

@@ -29,5 +29,41 @@ namespace ExCalculadora
             MessageBox.Show($"A soma de {n1} + {n2} é: {soma}");
 
         }
+
+        private void btnSubtrair_Click(object sender, EventArgs e)
+        {
+            double n1, n2;
+
+            n1 = Convert.ToDouble(txtBoxPrimeiroNumero.Text);
+            n2 = Convert.ToDouble(txtBoxSegundoNumero.Text);
+
+            double sub = n1 - n2;
+
+            MessageBox.Show($"O resultado de {n1} - {n2} = {sub}");
+        }
+
+        private void btnMultiplicar_Click(object sender, EventArgs e)
+        {
+            double n1, n2;
+
+            n1 = Convert.ToDouble(txtBoxPrimeiroNumero.Text);
+            n2 = Convert.ToDouble(txtBoxSegundoNumero.Text);
+
+            double mul = n1 * n2;
+
+            MessageBox.Show($"O resultado de {n1} * {n2} = {mul}");
+        }
+
+        private void btnDividir_Click(object sender, EventArgs e)
+        {
+            double n1, n2;
+
+            n1 = Convert.ToDouble(txtBoxPrimeiroNumero.Text);
+            n2 = Convert.ToDouble(txtBoxSegundoNumero.Text);
+
+            double div = n1 / n2;
+
+            MessageBox.Show($"O resultado de {n1} / {n2} = {div}");
+        }
     }
 }

@@ -1,0 +1,10 @@
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\bin\Debug\3VerificaAprovacao.exe.config
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\bin\Debug\3VerificaAprovacao.exe
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\bin\Debug\3VerificaAprovacao.pdb
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\obj\Debug\3VerificaAprovacao.csproj.AssemblyReference.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\obj\Debug\_3VerificaAprovacao.Form1.resources
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\obj\Debug\_3VerificaAprovacao.Properties.Resources.resources
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\obj\Debug\3VerificaAprovacao.csproj.GenerateResource.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\obj\Debug\3VerificaAprovacao.csproj.CoreCompileInputs.cache
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\obj\Debug\3VerificaAprovacao.exe
+C:\Users\luis_\Downloads\WindowsForms37-main\WindowsForms37-main\3VerificaAprovacao\obj\Debug\3VerificaAprovacao.pdb

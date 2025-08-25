@@ -1,11 +1,19 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExemploWF37", "ExemploWF37\ExemploWF37.csproj", "{2CBA51EF-FF53-442F-B268-D5CA955D8F36}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExCalculadora", "ExCalculadora\ExCalculadora.csproj", "{A2AA99C7-373B-4ECB-AA00-97A4CC43CE31}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1ExBoasVindas", "..\WindowsForms38\1ExBoasVindas\1ExBoasVindas.csproj", "{56240C91-DCEB-4054-A5D1-A09959966549}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2MediaAritmetica", "..\WindowsForms38\2MediaAritmetica\2MediaAritmetica.csproj", "{62DA6B67-C5F6-4D7E-9743-2A8E0BE8447D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3VerificaMedia", "..\WindowsForms38\3VerificaMedia\3VerificaMedia.csproj", "{AFD6AAE5-8314-4DF6-9ECA-A420D045F814}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4Tabuada", "..\WindowsForms38\4Tabuada\4Tabuada.csproj", "{7CBEC1D9-9F31-423F-B526-07D53E253FBC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +29,22 @@ Global
 		{A2AA99C7-373B-4ECB-AA00-97A4CC43CE31}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A2AA99C7-373B-4ECB-AA00-97A4CC43CE31}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A2AA99C7-373B-4ECB-AA00-97A4CC43CE31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56240C91-DCEB-4054-A5D1-A09959966549}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56240C91-DCEB-4054-A5D1-A09959966549}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56240C91-DCEB-4054-A5D1-A09959966549}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56240C91-DCEB-4054-A5D1-A09959966549}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62DA6B67-C5F6-4D7E-9743-2A8E0BE8447D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62DA6B67-C5F6-4D7E-9743-2A8E0BE8447D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62DA6B67-C5F6-4D7E-9743-2A8E0BE8447D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62DA6B67-C5F6-4D7E-9743-2A8E0BE8447D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFD6AAE5-8314-4DF6-9ECA-A420D045F814}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFD6AAE5-8314-4DF6-9ECA-A420D045F814}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFD6AAE5-8314-4DF6-9ECA-A420D045F814}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFD6AAE5-8314-4DF6-9ECA-A420D045F814}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CBEC1D9-9F31-423F-B526-07D53E253FBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CBEC1D9-9F31-423F-B526-07D53E253FBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CBEC1D9-9F31-423F-B526-07D53E253FBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CBEC1D9-9F31-423F-B526-07D53E253FBC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
