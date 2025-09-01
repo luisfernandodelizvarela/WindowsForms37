@@ -1,0 +1,11 @@
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\bin\Debug\6TesteRandom.exe.config
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\bin\Debug\6TesteRandom.exe
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\bin\Debug\6TesteRandom.pdb
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\6TesteRandom.csproj.AssemblyReference.cache
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\_6TesteRandom.Form1.resources
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\_6TesteRandom.Properties.Resources.resources
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\6TesteRandom.csproj.GenerateResource.cache
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\6TesteRandom.csproj.CoreCompileInputs.cache
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\6TesteRandom.exe
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\6TesteRandom.pdb
+C:\Users\luis_\source\repos\WindowsForms37\6TesteRandom\obj\Debug\6TesteRandom.exe.config

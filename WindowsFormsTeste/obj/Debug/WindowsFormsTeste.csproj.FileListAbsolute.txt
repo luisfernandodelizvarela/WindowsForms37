@@ -1,0 +1,11 @@
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\bin\Debug\WindowsFormsTeste.exe.config
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\bin\Debug\WindowsFormsTeste.exe
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\bin\Debug\WindowsFormsTeste.pdb
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.csproj.AssemblyReference.cache
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.Form1.resources
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.Properties.Resources.resources
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.csproj.GenerateResource.cache
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.csproj.CoreCompileInputs.cache
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.exe
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.pdb
+C:\Users\luis_\source\repos\WindowsForms37\WindowsFormsTeste\obj\Debug\WindowsFormsTeste.exe.config
